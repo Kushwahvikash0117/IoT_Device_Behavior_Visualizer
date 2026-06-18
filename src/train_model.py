@@ -1,4 +1,4 @@
-# src/train_model.py
+
 """
 Train autoencoder on normal behavior and compute anomaly scores.
 Saves scaler and autoencoder model to models/
